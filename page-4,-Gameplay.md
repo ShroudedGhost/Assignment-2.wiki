@@ -17,5 +17,6 @@ I plan to add a mechanic where the books or shattered pieces of glass on the flo
 
 Also, another mechanic I would like to add is when during a chase Dan can drop a bookshelf between him and the killer giving Dan more time to get far distance from the killer; plus if Dan drops a bookshelf directly on the killer, he will be given enormous amount of time due to the killer stuck under the bookshelf and will require time to get out of it. 
 
+Music- when the Killer is in a chase with Dan, scary music will play to make it intense and frightening.
 
 
