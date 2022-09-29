@@ -1,0 +1,5 @@
+Page 5 game world 
+
+ 
+
+The game world will take place in an abandoned private school in the woods inside a spooky dark library filled with aisles of tall bookshelves, messy piles of books will be on the floor with ripped pages, and the paper from the books are yellowing due to the oxidation, showing casing that the building and books have been abandon for so long with no one taking care of them. The library has an open area with tables with books stacked on each other, including lamps that were knocked onto the ground with shattered lightbulbs, leaving pieces of broken glass on the floor. Also, the library is dirty due to the long years of dust building up in the whole library. Spiders with their cobwebs all over the area, with other bugs as if it's their enclosure. Smeared blood on the floor, wall, and deceased bodies in the corner of the library; Bodies hung to the ceiling or stacked on each other; some bodies showed missing parts such as hands and legs. Furthermore, the library will not include any windows and lights, it will mostly be dark.
